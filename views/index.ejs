@@ -1,0 +1,49 @@
+<% include ./Partials/header.ejs %>
+
+<div class="w-full h-screen bg-zinc-100 flex items-center justify-center">
+  <div class="w-[22vw] min-w-[320px] h-[58vh] bg-white rounded-[35px] px-8 py-8">
+    
+    <h1 class="text-4xl text-center font-semibold text-zinc-700 tracking-tight capitalize leading-none mb-4">
+      Welcome To Pinterest
+    </h1>
+
+    <form action="/login" method="post">
+      <input
+        class="border border-zinc-300 rounded-md block mt-2 w-full px-3 py-2 text-sm outline-none"
+        type="text"
+        name="username"
+        placeholder="username"
+      >
+
+      <input
+        class="border border-zinc-300 rounded-md block mt-2 w-full px-3 py-2 text-sm outline-none"
+        type="password"
+        name="password"
+        placeholder="password"
+      >
+
+      <a
+        class="mt-3 text-sm font-semibold text-zinc-600 inline-block"
+        href="#"
+      >
+        Forgot password ?
+      </a>
+
+      <input
+        class="block mt-3 w-full px-3 py-2 bg-red-600 text-white rounded-full text-sm font-medium cursor-pointer"
+        type="submit"
+        value="Login"
+      >
+      <p class="text-[11px] text-center text-zinc-500 mt-6 leading-4">
+      By continuing, you agree to Pinterest's Terms of Service, Opens in a new tab and
+      acknowledge that you've read our Privacy Policy Notice at collection
+    </p>
+    </form>
+    <a class="inline-block mt-7 text-sm font-semibold text-zinc-700 text-center w-full" href="/register"> Don't have an account</a>
+
+    
+    
+  </div>
+</div>
+
+<% include ./Partials/footer.ejs %>
